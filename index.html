@@ -170,7 +170,7 @@
                     <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
                         <a href="#products" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-earth text-cream font-bold px-8 py-3.5 rounded-full hover:bg-earth-dark transition-all shadow-lg active:scale-95">
                             <i class="fa-solid fa-bag-shopping"></i>
-                            <span data-i18n="hero_cta_shop">تصفح 22 تصميم</span>
+                            <span data-i18n="hero_cta_shop">تصفح 23 تصميم</span>
                         </a>
                         <a href="#custom-order" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-cream text-earth-dark font-bold px-8 py-3.5 rounded-full border-2 border-earth/30 hover:border-earth hover:bg-white transition-all shadow-sm">
                             <i class="fa-solid fa-wand-magic-sparkles"></i>
@@ -209,14 +209,14 @@
         </div>
     </section>
 
-    <!-- ==================== 3. Product Catalog (22 Bags + Coming Soon) ==================== -->
+    <!-- ==================== 3. Product Catalog (23 Bags + Coming Soon) ==================== -->
     <section id="products" class="py-16 sm:py-24 bg-white/80 border-b border-sage-muted">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-10">
                 <h2 data-i18n="prod_heading" class="text-3xl sm:text-4xl font-extrabold text-earth-dark mb-3">كتالوج الشنط اليدوية</h2>
                 <div class="w-16 h-1 bg-rosebrand mx-auto rounded-full mb-4"></div>
                 <p data-i18n="prod_sub" class="text-earth/90 text-sm sm:text-base">
-                    تصفح جميع التصاميم (22 شنطة مميزة) وأضف ما يعجبك للسلة لإرسال طلبك مباشرة إلى إيميلنا أو واتساب.
+                    تصفح جميع التصاميم (23 شنطة مميزة) وأضف ما يعجبك للسلة لإرسال طلبك مباشرة إلى إيميلنا أو واتساب.
                 </p>
             </div>
 
@@ -480,8 +480,8 @@
         const ORDER_EMAIL = "shagrathreads@gmail.com";
 
         /**
-         * Complete 22-Bag Catalog + Coming Soon Placeholders.
-         * To display real photos, upload images/bag-1.png ... images/bag-22.png next to index.html.
+         * Complete 23-Bag Catalog + Coming Soon Placeholders.
+         * To display real photos, upload images/bag-1.png ... images/bag-23.png next to index.html.
          * To set prices later, update the `price` value (currently 0 -> displays "السعر عند الطلب").
          */
         const products = [
@@ -507,6 +507,7 @@
             { id: 20, category: "beaded", swatch: "#9a3412", price: 650, img: "images/bag-20.png", title_ar: "شنطة خرز عقيق/بني وأبيض", title_en: "Brown & White Marble Beaded Bag", desc_ar: "خرز عقيق متداخل بألوان البني والأبيض بلمسة طبيعية دافئة.", desc_en: "Marble-effect brown and white beads for an earthy aesthetic." },
             { id: 21, category: "crochet", swatch: "#fce7f3", price: 350, img: "images/bag-21.png", title_ar: "شنطة كليم كروشيه أبيض بأطراف باستيل", title_en: "White Crochet Bag with Pastel Trim", desc_ar: "خيط كليم أبيض ناصع مع أطراف باستيل ناعمة ومريحة.", desc_en: "Crisp white crochet bag accented with soft pastel yarn trim." },
             { id: 22, category: "beaded", swatch: "#fef3c7", price: 150, img: "images/bag-22.png", title_ar: "شنطة لؤلؤ ميني بلمسة الكرز الأحمر", title_en: "Mini Pearl Bag with Red Cherry Charm", desc_ar: "شنطة لؤلؤ ميني لطيفة مزينة بحلية الكرز الأحمر المميزة.", desc_en: "Charming mini pearl bag adorned with a handmade red cherry charm." },
+            { id: 25, category: "sequin", swatch: "#d9c3b0", price: 300, img: "images/bag-23.png", title_ar: "شنطة ساتان شامبانيا مضفّرة بمقبض لؤلؤ", title_en: "Champagne Woven Satin Clutch with Pearl Handle", desc_ar: "ساتان شامبانيا مضفّر يدوياً بملمس لامع، مع مقبض لؤلؤ وحلقات ذهبية للسهرات.", desc_en: "Hand-woven champagne satin clutch with a soft sheen, finished with a pearl handle and gold rings for evenings." },
 
             // Coming Soon Placeholders
             { id: 23, category: "coming_soon", comingSoon: true, swatch: "#a8c68e", price: 0, img: "images/soon-1.jpg", title_ar: "شنطة لؤلؤ وتطريز جديد (قريباً)", title_en: "New Pearl & Beaded Edition (Coming Soon)", desc_ar: "تصميم جديد قيد التنفيذ والتصوير — يمكنك حجزه أو طلب شبيه له.", desc_en: "A brand-new design currently in progress — request or pre-order now." },
@@ -525,11 +526,11 @@
                 hero_title_1: "قطع مصنوعة بحب",
                 hero_title_2: "وشغف يدوي",
                 hero_desc: "في <strong>shagra threads (شجرة)</strong>، ننسج كل شنطة بعناية من الخرز واللؤلؤ وكليم الكروشيه والترتر، لتصلك قطعة فريدة تناسب ذوقك وإطلالتك.",
-                hero_cta_shop: "تصفح 22 تصميم",
+                hero_cta_shop: "تصفح 23 تصميم",
                 hero_cta_custom: "اطلب تصميمك الخاص",
                 hero_float_badge: "صناعة يدوية 100%",
                 prod_heading: "كتالوج الشنط اليدوية",
-                prod_sub: "تصفح جميع التصاميم (22 شنطة مميزة) وأضف ما يعجبك للسلة لإرسال طلبك مباشرة إلى إيميلنا أو واتساب.",
+                prod_sub: "تصفح جميع التصاميم (23 شنطة مميزة) وأضف ما يعجبك للسلة لإرسال طلبك مباشرة إلى إيميلنا أو واتساب.",
                 filter_all: "الكل",
                 filter_beaded: "لؤلؤ وخرز",
                 filter_crochet: "كروشيه وكليم",
@@ -602,11 +603,11 @@
                 hero_title_1: "Pieces crafted with love",
                 hero_title_2: "& handmade passion",
                 hero_desc: "At <strong>shagra threads</strong>, every bag is carefully handcrafted from pearls, crystals, chunky crochet yarn, and sequins to complement your unique style.",
-                hero_cta_shop: "Browse 22 Designs",
+                hero_cta_shop: "Browse 23 Designs",
                 hero_cta_custom: "Request Custom Bag",
                 hero_float_badge: "100% Handmade",
                 prod_heading: "Handmade Bag Catalog",
-                prod_sub: "Explore all 22 unique designs and add your favorites to the cart to send your order directly to our email or WhatsApp.",
+                prod_sub: "Explore all 23 unique designs and add your favorites to the cart to send your order directly to our email or WhatsApp.",
                 filter_all: "All",
                 filter_beaded: "Beaded & Pearl",
                 filter_crochet: "Crochet & Knitted",
